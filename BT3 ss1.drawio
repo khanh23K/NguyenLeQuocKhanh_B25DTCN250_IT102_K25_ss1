@@ -1,0 +1,37 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="bfdXyPMYpBCgfm_2RBbj">
+    <mxGraphModel dx="640" dy="365" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-1" value="Bắt đầu" style="shape=ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="150" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-2" value="Nhập hai số nguyên a, b" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="250" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-3" value="SUM = a + b" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="350" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-4" value="Xuất kết quả SUM" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="450" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-5" value="Kết thúc" style="shape=ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="550" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="W_DNse6BU4_0cPP3FP4c-1" target="W_DNse6BU4_0cPP3FP4c-2">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="W_DNse6BU4_0cPP3FP4c-2" target="W_DNse6BU4_0cPP3FP4c-3">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="W_DNse6BU4_0cPP3FP4c-3" target="W_DNse6BU4_0cPP3FP4c-4">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="W_DNse6BU4_0cPP3FP4c-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="W_DNse6BU4_0cPP3FP4c-4" target="W_DNse6BU4_0cPP3FP4c-5">
+          <mxGeometry as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

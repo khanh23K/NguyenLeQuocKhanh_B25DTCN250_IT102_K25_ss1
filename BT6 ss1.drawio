@@ -1,0 +1,73 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="zmX4FNmB9Nauqpeq67cu">
+    <mxGraphModel dx="853" dy="487" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-30" value="Bắt đầu" style="shape=ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-31" value="Nhập a, b" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="140" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-32" value="a = 0 ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="550" y="240" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-33" value="b = 0 ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="240" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-34" value="x = -b / a" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="770" y="250" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-35" value="Xuất: &quot;Phương trình có vô số nghiệm&quot;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="640" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-36" target="YmAhM-SHT7uQKGKnA9pB-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-36" value="Xuất: &quot;Phương trình vô nghiệm&quot;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="520" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-37" value="Xuất: &quot;Phương trình có nghiệm duy nhất&quot;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="740" y="450" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-38" value="Kết thúc" style="shape=ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-30" target="YmAhM-SHT7uQKGKnA9pB-31">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-31" target="YmAhM-SHT7uQKGKnA9pB-32">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-41" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-32" target="YmAhM-SHT7uQKGKnA9pB-33">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-42" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-32" target="YmAhM-SHT7uQKGKnA9pB-34">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-43" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-33" target="YmAhM-SHT7uQKGKnA9pB-35">
+          <mxGeometry as="geometry">
+            <mxPoint x="-95" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-44" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-33" target="YmAhM-SHT7uQKGKnA9pB-36">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-34" target="YmAhM-SHT7uQKGKnA9pB-37">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-46" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-35" target="YmAhM-SHT7uQKGKnA9pB-38">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="YmAhM-SHT7uQKGKnA9pB-48" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="YmAhM-SHT7uQKGKnA9pB-37" target="YmAhM-SHT7uQKGKnA9pB-38">
+          <mxGeometry as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
