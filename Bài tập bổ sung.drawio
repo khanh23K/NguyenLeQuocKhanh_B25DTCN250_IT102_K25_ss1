@@ -1,0 +1,113 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram id="max-min-flowchart" name="Flowchart-TimMaxMin3So">
+    <mxGraphModel dx="1281" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="Bắt đầu" style="shape=ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="input" value="Nhập a, b, c" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="180" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="init" value="max = a, min = a" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="280" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="b &gt; max ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="380" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="update_max_b" value="max = b" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="b &lt; min ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="570" y="460" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="update_min_b" value="min = b" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="770" y="580" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="c &gt; max ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="700" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="update_max_c" value="max = c" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="10" y="830" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="update_min_c" value="min = c" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="900" y="980" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="output" value="Xuất max, min" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="1230" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="Kết thúc" style="shape=ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="430" y="1390" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="start" target="input" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="input" target="init" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="init" target="d1" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d1" target="update_max_b" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d1" target="d2" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="update_max_b" target="d2" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d2" target="update_min_b" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d2" target="d3" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="update_min_b" target="d3" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d3" target="update_max_c" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d3" target="d4" edge="1">
+          <mxGeometry as="geometry">
+            <mxPoint x="-120" y="-195" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="update_max_c" target="d4" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d4" target="update_min_c" edge="1">
+          <mxGeometry as="geometry">
+            <mxPoint x="-70" y="125" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d4" target="output" edge="1">
+          <mxGeometry as="geometry">
+            <mxPoint x="105" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d4" target="output" edge="1">
+          <mxGeometry as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="1170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="output" target="end" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="Vwqm1z7JNGQcsSOZpWZk-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" edge="1" parent="1" source="update_min_c" target="d4">
+          <mxGeometry as="geometry">
+            <mxPoint x="840" y="890" as="sourcePoint" />
+            <mxPoint x="490" y="1230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d4" value="c &lt; min ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="140" y="1130" width="140" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
